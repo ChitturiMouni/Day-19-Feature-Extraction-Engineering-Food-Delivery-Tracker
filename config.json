@@ -1,0 +1,8 @@
+{
+  "record_count": 35000,
+  "random_seed": 42,
+  "test_size": 0.2,
+  "output_dir": "outputs",
+  "data_dir": "data",
+  "target_column": "delivery_minutes"
+}
